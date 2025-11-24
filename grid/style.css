@@ -1,0 +1,45 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.grid-container {
+  display: grid;
+  font-size: 40px;
+  grid-template-columns: 200px 200px;
+}
+
+.item:nth-of-type(1) {
+  background: red;
+}
+.item:nth-of-type(2) {
+  background-color: black;
+  color: white;
+}
+.item:nth-of-type(3) {
+  background-color: blue;
+}
+
+.item:nth-of-type(4) {
+  background-color: green;
+}
+
+.item:nth-of-type(5) {
+  background-color: yellow;
+}
+
+.item:nth-of-type(6) {
+  background-color: violet;
+  /* grid-column: 2 / 3;
+  grid-row: 1/ 2; */
+}
+.item:nth-of-type(7) {
+  background-color: gray;
+}
+.item:nth-of-type(8) {
+  background-color: skyblue;
+}
+.item:nth-of-type(9) {
+  background: fuchsia;
+}
